@@ -1,0 +1,186 @@
+@font-face {
+  font-family: 'MyCustomFont';
+  src: url('fonts/Inconsolata-VariableFont_wdth\,wght.ttf') format('ttf');
+}
+
+body {
+  background-image: url("images/background-desktop.png");
+  background-repeat: no-repeat;   
+  background-position: center;
+  background-size: cover; 
+  font-family: 'myCustomFont', sans-serif;
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+/* .decor {
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+  opacity: 0.95;
+} */
+
+.circle-tl {
+  top: -60px;
+  left: 20px;
+  width: 160px;
+  position: absolute;
+}
+
+.circle-bl {
+  bottom: 328px;
+  right: 274px;
+  width: 160px;
+  position: absolute;
+}
+
+.lines-right {
+  top: 0px;
+  right: 0px;
+  width: 1200px;
+}
+
+.squiggle-top {
+  top: 70px;
+  right: -73px;
+  width: 350px;
+  transform: rotate(6deg);
+  position: absolute;
+}
+
+.squiggle-bottom {
+  bottom: 0px;
+  left: 0px;
+  width: 700px;
+  position: absolute;
+}
+.ticket {
+  top: 200px;
+  left: 20px;
+  width: 30px;
+}
+.header{
+  top: 30px;
+  left: 530px;
+  width:170px;
+  position: absolute;
+}
+.p1{
+  left: 360px;
+  top: 50px;
+  color: white;
+  font-size: 40px;
+  text-align: center;
+  line-height: 44px;
+  position: absolute;
+}
+.p2{
+  left: 400px;
+  top: 175px;
+  color: silver;
+  font-size: 16px;
+  text-align: center;
+  position: absolute;
+}
+.label1{
+  left: 470px;
+  top: 250px;
+  color: silver;
+  position: absolute;
+}
+.label1 input{
+  height: 90px;
+  width: 300px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px dashed slategray;
+  border-radius: 6px;
+}
+.label1 img{
+  font-display: block;
+  position: absolute;
+  top: 50%;
+  left: 10px;
+}
+.label2 input{
+  background-color: rgba(255, 255, 255, 0.1);
+}
+.label3 input{
+  background-color: rgba(255, 255, 255, 0.1);
+}
+.label4 input{
+  background-color: rgba(255, 255, 255, 0.1);
+}
+.label2{
+  left: 470px;
+  top: 410px;
+  color: silver;
+  position: absolute;
+}
+.label2 input{
+  height: 30px;
+  width: 300px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid slategray;
+  border-radius: 6px;
+}
+.label3{
+  left: 470px;
+  top: 490px;
+  color: silver;
+  position: absolute;
+}
+.label3 input{
+  height: 30px;
+  width: 300px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid slategray;
+  border-radius: 6px;
+}
+.label4{
+  left: 470px;
+  top: 570px;
+  color: silver;
+  position: absolute;
+}
+.label4 input{
+  height: 30px;
+  width: 300px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid slategray;
+  border-radius: 6px;
+}
+button{
+  padding: 8px 98px;
+  position: absolute;
+  left: 470px;
+  top: 645px;
+  background-color: #FA8072;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: small;
+}
+@media (max-width: 900px) {
+  .ticket {
+    height: 420px;
+  }
+  .circle-tl { width: 120px; left: 10px; top: 10px; }
+  .circle-bl { width: 260px; left: 0; bottom: -10px; }
+  .lines-right { display: none; }
+  .squiggle-top { width: 160px; right: 60px; top: 0; }
+  .squiggle-bottom { width: 200px; right: 10px; }
+}
+
+@media (max-width: 480px) {
+  .ticket { height: 360px; width: 95%; }
+  .circle-bl { display: none; }
+  .squiggle-bottom { display: none; }
+}
